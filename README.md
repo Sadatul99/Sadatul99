@@ -61,7 +61,7 @@
 </p>
 
 
-### 🛠️ Tech Stack by Sector
+### 🛠️ Tech Stack
 
 #### 🎨 Frontend &amp; UI
 <p align="left">
