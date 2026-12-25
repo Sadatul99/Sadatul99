@@ -1,14 +1,21 @@
 # 👋 Hi, I'm MD. Sadatul Hossain
 
-### Full-Stack Developer | Exploring AI Engineering
+### Full-Stack Developer | AI Engineering Enthusiast
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;MERN+Stack+Developer;Exploring+AI+Engineering;Building+Useful+Digital+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Full-Stack+Developer;MERN+Stack+Developer;Exploring+AI+Engineering;Building+Useful+Digital+Products)" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;MERN+Stack+Developer;Exploring+AI+Engineering;Building+AI-Powered+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Developer;MERN+Stack+Developer;Exploring+AI+Engineering;Building+AI-Powered+Applications)" alt="Typing SVG" />
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/github/followers/Sadatul99?style=for-the-badge&color=blue](https://img.shields.io/github/followers/Sadatul99?style=for-the-badge\&color=blue)" />
-&#x20; \<img src="[https://img.shields.io/github/stars/Sadatul99?style=for-the-badge&color=yellow](https://img.shields.io/github/stars/Sadatul99?style=for-the-badge\&color=yellow)" />
+&#x20; \<a href="[https://github.com/Sadatul99](https://github.com/Sadatul99)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/Sadatul99?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/Sadatul99?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Sadatul99?tab=repositories](https://github.com/Sadatul99?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Repositories-Explore-2ea44f?style=for-the-badge&logo=github](https://img.shields.io/badge/Repositories-Explore-2ea44f?style=for-the-badge\&logo=github)" alt="Repositories" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:shsipto99\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
 \</p>
 
 ---
@@ -17,72 +24,110 @@
 
 I'm a Computer Science student and Full-Stack Developer passionate about building scalable, efficient, and user-focused software applications.
 
-I have a foundation in **MERN Stack development** and I'm currently expanding my knowledge of modern software engineering, advanced backend development, and AI Engineering.
+I have a foundation in **MERN Stack development** and I'm currently expanding my expertise in modern software engineering, advanced backend development, and AI Engineering.
 
-- 🔭 Building full-stack web applications.
+- 🔭 Building full-stack web applications and practical software projects.
 - 🌱 Exploring **TypeScript, Next.js, and Advanced Backend Development**.
 - 🤖 Learning **LLMs, RAG, AI Agents, and AI-powered applications**.
-- 🛠️ Improving my skills in backend architecture and database design.
+- 🛠️ Improving my skills in backend architecture, databases, and scalable systems.
+- 💡 Interested in integrating AI capabilities into modern web applications.
 - 🎯 Focused on becoming a well-rounded Software Engineer.
 
 ---
 
 ## 🚀 Featured Projects
 
-### CG Savior
+### 1. CG Savior
 
-A resource-sharing platform for university students.
+A resource-sharing platform where university students can share and access useful course materials.
 
-- React, Tailwind CSS, Express.js, MongoDB
+**Tech Stack:** React · Tailwind CSS · Express.js · MongoDB · Firebase
 
-[Live Demo](https://cgsavior.web.app/dashboard) · [Frontend Repository](https://github.com/Sadatul99/cg-savior-client) · [Backend Repository](https://github.com/Sadatul99/cg-savior-server)
+\<p>
+&#x20; \<a href="[https://cgsavior.web.app/dashboard](https://cgsavior.web.app/dashboard)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge)" alt="Live Demo" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Sadatul99/cg-savior-client](https://github.com/Sadatul99/cg-savior-client)">
+&#x20;   \<img src="[https://img.shields.io/badge/Frontend-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Frontend-GitHub-181717?style=for-the-badge\&logo=github)" alt="Frontend Repository" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Sadatul99/cg-savior-server](https://github.com/Sadatul99/cg-savior-server)">
+&#x20;   \<img src="[https://img.shields.io/badge/Backend-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Backend-GitHub-181717?style=for-the-badge\&logo=github)" alt="Backend Repository" />
+&#x20; \</a>
+\</p>
 
-### Hanle – Skincare Website
+### 2. Hanle – Skincare Website
 
-[Live Demo](https://camellia-skincare.vercel.app/)
+A skincare-focused web project designed to provide a clean and user-friendly browsing experience.
 
-### Personal Portfolio
+\<p>
+&#x20; \<a href="[https://camellia-skincare.vercel.app/](https://camellia-skincare.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge)" alt="Live Demo" />
+&#x20; \</a>
+\</p>
 
-[Visit Portfolio](https://luminous-scroll-show.lovable.app/)
+### 3. Personal Portfolio
+
+A personal portfolio showcasing my background, skills, and development projects.
+
+\<p>
+&#x20; \<a href="[https://luminous-scroll-show.lovable.app/](https://luminous-scroll-show.lovable.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-2ea44f?style=for-the-badge](https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-2ea44f?style=for-the-badge)" alt="Portfolio" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🧰 Tech Stack
 
-**Core Technologies**
+### Core Technologies
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=javascript,react,tailwind,nodejs,express,mongodb,firebase,git,github](https://skillicons.dev/icons?i=javascript,react,tailwind,nodejs,express,mongodb,firebase,git,github)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,react,tailwind,nodejs,express,mongodb,firebase,git,github](https://skillicons.dev/icons?i=javascript,react,tailwind,nodejs,express,mongodb,firebase,git,github)" alt="Core Technologies" />
+\</p>
 
-**Currently Exploring**
+### Currently Exploring
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=typescript,nextjs,python](https://skillicons.dev/icons?i=typescript,nextjs,python)" /> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=typescript,nextjs,python](https://skillicons.dev/icons?i=typescript,nextjs,python)" alt="Currently Exploring" />
+\</p>
 
-**AI Engineering:** LLMs · RAG · AI Agents · AI-powered applications
+### AI Engineering
+
+LLMs · Retrieval-Augmented Generation (RAG) · AI Agents · AI-powered Applications
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Sadatul99&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Sadatul99\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sadatul99&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadatul99\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-### 🔥 Contribution Streak
-
 \<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Sadatul99&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sadatul99\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Sadatul99&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Sadatul99\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sadatul99&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadatul99\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
 \</p>
 
-### 📈 Contribution Activity
+### ⭐ GitHub Contributions & Streak
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sadatul99&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Sadatul99\&theme=tokyo-night\&hide_border=true\&area=true)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Sadatul99&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sadatul99\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+### 📈 Contribution Activity Graph
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sadatul99&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Sadatul99\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" />
+\</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/Sadatul99](https://github.com/Sadatul99)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:shsipto99\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/Sadatul99](https://github.com/Sadatul99)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="mailto\:shsipto99\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://www.linkedin.com/in/sadatul-hossain](https://www.linkedin.com/in/sadatul-hossain)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
 
 ---
 
 \<p align="center">
 &#x20; \<i>Building, learning, and improving one project at a time.\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Sadatul99&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Sadatul99\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
 \</p>
