@@ -1,10 +1,20 @@
-<!-- Header Banner -->
+<!-- Coding-Themed Header Banner -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=MD.%20Sadatul%20Hossain&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20Engineering&descAlignY=60&descSize=18"
-    alt="MD. Sadatul Hossain Banner"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:7aa2f7&height=180&section=header&text=%3E_%20MD.%20Sadatul%20Hossain&fontSize=38&fontColor=7dcfff&fontAlignY=38&desc=const%20role%20%3D%20%22Full-Stack%20%26%20AI%20Engineer%22%3B&descAlignY=62&descSize=16&descColor=a9b1d6"
+    alt="MD. Sadatul Hossain Coding Banner"
     width="100%"
   />
+</p>
+
+<!-- Animated Typing Subtitle -->
+<p align="center">
+  <a href="https://github.com/sadatul99">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+with+TypeScript%2C+Node.js+%26+Next.js;Designing+scalable+full-stack+applications;Exploring+AI+Engineering+%26+Neural+Networks;Open+to+collaborate+on+CG+Savior"
+      alt="Typing SVG"
+    />
+  </a>
 </p>
 
 <p align="center">
