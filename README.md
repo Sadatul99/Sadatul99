@@ -28,9 +28,7 @@
 | **Camellia / Hanle Skin Care** | Skincare storefront &amp; full-stack web experience | [camellia-skincare.vercel.app](https://camellia-skincare.vercel.app/) |
 | **Portfolio &amp; Project Hub** | Curated showcase of projects &amp; engineering experience | [luminous-scroll-show.lovable.app](https://luminous-scroll-show.lovable.app/) |
 
-> 💡 **Tip:** Pin up to 6 repositories directly on your `sadatul99` GitHub profile (such as `cg-savior-client`, `cg-savior-server`, and `camellia-skincare`) so visitors see live stars, descriptions, and code right below this README.
 
----
 
 ### 📊 GitHub Analytics, Streak &amp; Activity
 
