@@ -1,133 +1,200 @@
-# 👋 Hi, I'm MD. Sadatul Hossain
+<div align="center">
 
-### Full-Stack Developer | AI Engineering Enthusiast
+# Hi 👋, I'm MD SADATUL HOSSAIN
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;MERN+Stack+Developer;Exploring+AI+Engineering;Building+AI-Powered+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Developer;MERN+Stack+Developer;Exploring+AI+Engineering;Building+AI-Powered+Applications)" alt="Typing SVG" />
-\</p>
+### Full-Stack Software Engineer & AI Engineering Enthusiast
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Sadatul99](https://github.com/Sadatul99)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/Sadatul99?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/Sadatul99?label=Followers\&style=for-the-badge\&color=blue)" alt="GitHub Followers" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Sadatul99?tab=repositories](https://github.com/Sadatul99?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Repositories-Explore-2ea44f?style=for-the-badge&logo=github](https://img.shields.io/badge/Repositories-Explore-2ea44f?style=for-the-badge\&logo=github)" alt="Repositories" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:shsipto99\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=udaysharmadev&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/udaysharmadev)
+[![GitHub Followers](https://img.shields.io/github/followers/udaysharmadev?label=Followers&style=flat-square&color=1f2328)](https://github.com/udaysharmadev)
+[![GitHub Stars](https://img.shields.io/github/stars/udaysharmadev?label=Total%20Stars&style=flat-square&color=eab308)](https://github.com/udaysharmadev)
+[![GitHub Repos](https://img.shields.io/github/repos/udaysharmadev?label=Public%20Repos&style=flat-square&color=16a34a)](https://github.com/udaysharmadev?tab=repositories)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I'm a Computer Science student and Full-Stack Developer passionate about building scalable, efficient, and user-focused software applications.
-
-I have a foundation in **MERN Stack development** and I'm currently expanding my expertise in modern software engineering, advanced backend development, and AI Engineering.
-
-- 🔭 Building full-stack web applications and practical software projects.
-- 🌱 Exploring **TypeScript, Next.js, and Advanced Backend Development**.
-- 🤖 Learning **LLMs, RAG, AI Agents, and AI-powered applications**.
-- 🛠️ Improving my skills in backend architecture, databases, and scalable systems.
-- 💡 Interested in integrating AI capabilities into modern web applications.
-- 🎯 Focused on becoming a well-rounded Software Engineer.
+- 🔭 Currently working on **[Camellia Skincare](https://camellia-skincare.vercel.app/)** — full-stack e-commerce web experience
+- 🌱 Currently learning **AI Engineering**, deep learning, and neural network workflows
+- 👯 Looking to collaborate on **[CG Savior](https://cgsavior.web.app/dashboard)** (`cg-savior-client` & `cg-savior-server`)
+- 🤝 Looking for help & contributors on **[CG Savior](https://cgsavior.web.app/dashboard)**
+- 👨‍💻 All projects & experience showcase: **[Portfolio & Experience](https://luminous-scroll-show.lovable.app/)**
+- 💬 Ask me about **Full-Stack Development** (TypeScript, Node.js, Express, Next.js, PostgreSQL, MongoDB)
+- 📫 Reach me at **shsipto99@gmail.com**
 
 ---
 
-## 🚀 Featured Projects
+## 📊 GitHub Analytics, Streak & Commit Activity
 
-### 1. CG Savior
+<div align="center">
 
-A resource-sharing platform where university students can share and access useful course materials.
+<a href="https://github.com/udaysharmadev">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=udaysharmadev&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"
+    alt="udaysharmadev GitHub Stats (Commits, Stars, PRs, Issues)"
+    height="175"
+  />
+</a>
+<a href="https://github.com/udaysharmadev">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=udaysharmadev&theme=tokyonight&hide_border=true"
+    alt="udaysharmadev Contribution Streak"
+    height="175"
+  />
+</a>
 
-**Tech Stack:** React · Tailwind CSS · Express.js · MongoDB · Firebase
+</div>
 
-\<p>
-&#x20; \<a href="[https://cgsavior.web.app/dashboard](https://cgsavior.web.app/dashboard)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge)" alt="Live Demo" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Sadatul99/cg-savior-client](https://github.com/Sadatul99/cg-savior-client)">
-&#x20;   \<img src="[https://img.shields.io/badge/Frontend-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Frontend-GitHub-181717?style=for-the-badge\&logo=github)" alt="Frontend Repository" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Sadatul99/cg-savior-server](https://github.com/Sadatul99/cg-savior-server)">
-&#x20;   \<img src="[https://img.shields.io/badge/Backend-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Backend-GitHub-181717?style=for-the-badge\&logo=github)" alt="Backend Repository" />
-&#x20; \</a>
-\</p>
+<br />
 
-### 2. Hanle – Skincare Website
+<div align="center">
 
-A skincare-focused web project designed to provide a clean and user-friendly browsing experience.
+<a href="https://github.com/udaysharmadev">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=udaysharmadev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+    alt="udaysharmadev Top Languages"
+    height="165"
+  />
+</a>
 
-\<p>
-&#x20; \<a href="[https://camellia-skincare.vercel.app/](https://camellia-skincare.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge)" alt="Live Demo" />
-&#x20; \</a>
-\</p>
+</div>
 
-### 3. Personal Portfolio
+### 📈 Contribution Activity & Commit Graph
 
-A personal portfolio showcasing my background, skills, and development projects.
+<div align="center">
 
-\<p>
-&#x20; \<a href="[https://luminous-scroll-show.lovable.app/](https://luminous-scroll-show.lovable.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-2ea44f?style=for-the-badge](https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-2ea44f?style=for-the-badge)" alt="Portfolio" />
-&#x20; \</a>
-\</p>
+<a href="https://github.com/udaysharmadev">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=udaysharmadev&theme=tokyo-night&hide_border=true&area=true"
+    alt="udaysharmadev Contribution Activity and Commit Graph"
+  />
+</a>
 
----
-
-## 🧰 Tech Stack
-
-### Core Technologies
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,react,tailwind,nodejs,express,mongodb,firebase,git,github](https://skillicons.dev/icons?i=javascript,react,tailwind,nodejs,express,mongodb,firebase,git,github)" alt="Core Technologies" />
-\</p>
-
-### Currently Exploring
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=typescript,nextjs,python](https://skillicons.dev/icons?i=typescript,nextjs,python)" alt="Currently Exploring" />
-\</p>
-
-### AI Engineering
-
-LLMs · Retrieval-Augmented Generation (RAG) · AI Agents · AI-powered Applications
+</div>
 
 ---
 
-## 📊 GitHub Analytics
+## ⭐ Featured Projects
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Sadatul99&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Sadatul99\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sadatul99&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sadatul99\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
-
-### ⭐ GitHub Contributions & Streak
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Sadatul99&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Sadatul99\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-\</p>
-
-### 📈 Contribution Activity Graph
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Sadatul99&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Sadatul99\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" />
-\</p>
+| Project | Description | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **CG Savior** | Academic & student dashboard platform (`cg-savior-client` & `cg-savior-server`) seeking collaborators and contributors | TypeScript, React / Next.js, Node.js, Express | [Live App](https://cgsavior.web.app/dashboard) |
+| **Camellia Skincare** | Skincare storefront & web application with a clean product experience | Next.js / React, TypeScript, Tailwind CSS | [Live Demo](https://camellia-skincare.vercel.app/) |
+| **Portfolio & Experience Hub** | Central showcase of full-stack projects, builds, and engineering experience | Web / React, TypeScript | [Portfolio](https://luminous-scroll-show.lovable.app/) |
 
 ---
 
-## 🤝 Connect With Me
+## 🛠️ Languages & Tools
 
-\<p align="center">   \<a href="[https://github.com/Sadatul99](https://github.com/Sadatul99)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="mailto\:shsipto99\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://www.linkedin.com/in/sadatul-hossain](https://www.linkedin.com/in/sadatul-hossain)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
+### Full-Stack & Backend
+<p align="left">
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="38" height="38" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="38" height="38" />
+  </a>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="38" height="38" />
+  </a>
+  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="38" height="38" />
+  </a>
+  <a href="https://nestjs.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="NestJS" width="38" height="38" />
+  </a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="38" height="38" />
+  </a>
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="38" height="38" />
+  </a>
+  <a href="https://redux.js.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" width="38" height="38" />
+  </a>
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="38" height="38" />
+  </a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="38" height="38" />
+  </a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="38" height="38" />
+  </a>
+</p>
+
+### Databases & AI / ML
+<p align="left">
+  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="38" height="38" />
+  </a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="38" height="38" />
+  </a>
+  <a href="https://redis.io" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="38" height="38" />
+  </a>
+  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="38" height="38" />
+  </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="38" height="38" />
+  </a>
+  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="38" height="38" />
+  </a>
+  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="38" height="38" />
+  </a>
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="38" height="38" />
+  </a>
+</p>
+
+### DevOps & Cloud
+<p align="left">
+  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="38" height="38" />
+  </a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="38" height="38" />
+  </a>
+  <a href="https://kubernetes.io" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="38" height="38" />
+  </a>
+  <a href="https://www.nginx.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="38" height="38" />
+  </a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="38" height="38" />
+  </a>
+  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" width="38" height="38" />
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="38" height="38" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building, learning, and improving one project at a time.\</i>
-\</p>
+## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Sadatul99&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Sadatul99\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-\</p>
+<p align="left">
+  <a href="https://twitter.com/sadatul99" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter sadatul99" height="30" width="40" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://www.facebook.com/YOUR-FACEBOOK-HANDLE/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" />
+  </a>
+  <a href="https://www.youtube.com/@YOUR-YOUTUBE-HANDLE" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" />
+  </a>
+  <a href="https://discord.gg/ZEUzzsfvA6" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40" />
+  </a>
+</p>
