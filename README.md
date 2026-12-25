@@ -1,5 +1,11 @@
-<h1 align="center">Hi 👋, I'm MD. Sadatul Hossain</h1>
-<h3 align="center">Full-Stack Software Engineer • TypeScript, Node.js, PostgreSQL &amp; Next.js • Exploring AI Engineering</h3>
+<!-- Header Banner -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=MD.%20Sadatul%20Hossain&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20Engineering&descAlignY=60&descSize=18"
+    alt="MD. Sadatul Hossain Banner"
+    width="100%"
+  />
+</p>
 
 <p align="center">
   <a href="https://luminous-scroll-show.lovable.app/" target="_blank" rel="noreferrer">Portfolio &amp; Experience</a> •
