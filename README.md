@@ -60,25 +60,6 @@
   </a>
 </p>
 
-<!-- Contribution & Commit Activity Graph -->
-<p align="center">
-  <a href="https://github.com/sadatul99">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=sadatul99&theme=tokyo-night&hide_border=true&area=true"
-      alt="sadatul99 Contribution Activity Graph"
-    />
-  </a>
-</p>
-
-<!-- Profile Views Counter -->
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=sadatul99&label=Profile%20Views&color=0e75b6&style=flat"
-    alt="sadatul99 profile views"
-  />
-</p>
-
----
 
 ### 🛠️ Tech Stack by Sector
 
