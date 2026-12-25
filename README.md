@@ -1,7 +1,7 @@
-<!-- Coding-Themed Header Banner -->
+<!-- Coding-Themed Header Banner (Fixed) -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:7aa2f7&height=180&section=header&text=%3E_%20MD.%20Sadatul%20Hossain&fontSize=38&fontColor=7dcfff&fontAlignY=38&desc=const%20role%20%3D%20%22Full-Stack%20%26%20AI%20Engineer%22%3B&descAlignY=62&descSize=16&descColor=a9b1d6"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:7aa2f7&height=180&section=header&text=MD.%20Sadatul%20Hossain&fontSize=40&fontColor=7dcfff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20Engineering&descAlignY=62&descSize=16"
     alt="MD. Sadatul Hossain Coding Banner"
     width="100%"
   />
