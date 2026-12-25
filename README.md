@@ -1,25 +1,16 @@
 <!-- Coding-Themed Header Banner (Fixed) -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:7aa2f7&height=180&section=header&text=MD.%20Sadatul%20Hossain&fontSize=40&fontColor=7dcfff&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20Engineering&descAlignY=62&descSize=16"
-    alt="MD. Sadatul Hossain Coding Banner"
-    width="100%"
-  />
+  <img src="./banner.svg" alt="MD. Sadatul Hossain - Full-Stack & AI Engineer" width="100%" />
 </p>
+
 <!-- Animated Typing Subtitle -->
 <p align="center">
   <a href="https://github.com/sadatul99">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+with+TypeScript%2C+Node.js+%26+Next.js;Designing+scalable+full-stack+applications;Exploring+AI+Engineering+%26+Neural+Networks;Open+to+collaborate+on+CG+Savior"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+with+TypeScript%2C+Node.js+%26+Next.js;Designing+scalable+full-stack+applications;Exploring+AI+Engineering+%26+Neural+Networks;Open+to+collaborate"
       alt="Typing SVG"
     />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://luminous-scroll-show.lovable.app/" target="_blank" rel="noreferrer">Portfolio &amp; Experience</a> •
-  <a href="mailto:shsipto99@gmail.com">shsipto99@gmail.com</a> •
-  <a href="https://github.com/sadatul99" target="_blank" rel="noreferrer">GitHub</a>
 </p>
 
 ---
