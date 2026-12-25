@@ -6,7 +6,6 @@
     width="100%"
   />
 </p>
-
 <!-- Animated Typing Subtitle -->
 <p align="center">
   <a href="https://github.com/sadatul99">
