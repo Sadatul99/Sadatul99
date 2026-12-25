@@ -17,6 +17,7 @@
 - 👨‍💻 **All projects &amp; experience:** [luminous-scroll-show.lovable.app](https://luminous-scroll-show.lovable.app/)
 - 💬 **Ask me about:** Full-stack web development (TypeScript, Node.js, Express.js, PostgreSQL, Next.js)
 - 📫 **Reach out:** [shsipto99@gmail.com](mailto:shsipto99@gmail.com)
+- 📍 **Location:** Dhaka,Bangladesh.
 
 ---
 
